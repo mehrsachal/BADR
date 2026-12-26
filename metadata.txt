@@ -1,18 +1,19 @@
 [general]
 name=BADR
-description=Minimalist AI assistant for executing GIS operations via natural language
-about=A streamlined, minimalist AI assistant that executes GIS operations and Python scripts in QGIS via natural language. Features a clean, single-purpose input interface for efficient geospatial analysis without complex configuration.
-version=1.1.0
+description=Run GIS tasks in QGIS from plain-language requests
+about=BADR runs GIS tasks in QGIS from plain-language requests by writing and running PyQGIS scripts. It is based on GIS Chat for QGIS by Zsolt Zoltan Feher (MIT License) and adds local GeoAI models, image input, notes search and session history. Requires an API key for Claude, GPT or Gemini, or a local Ollama install. Optional: the earthengine-api Python package for Google Earth Engine, and the GeoAI plugin for local models. Generated scripts are not sandboxed, so keep confirmation turned on.
+version=1.1.1
 qgisMinimumVersion=3.34
 qgisMaximumVersion=4.99
 author=Mehr Sachal
 email=mehrsachal@gmail.com
-repository=
-tracker=
-homepage=
+repository=https://github.com/mehrsachal/BADR
+tracker=https://github.com/mehrsachal/BADR/issues
+homepage=https://github.com/mehrsachal/BADR
 tags=ai,automation,geoprocessing,minimalist,llm,qgis,python
 category=Plugins
 icon=icon.png
 experimental=False
 deprecated=False
 hasProcessingProvider=no
+license=MIT
