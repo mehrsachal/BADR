@@ -1,5 +1,19 @@
 # Changelog
 
+Versions 1.0.0 and 1.1.0 below are the history of [GIS Chat for QGIS](https://github.com/Nagyhoho1234/QGISChat) by Zsolt Zoltan Feher, which BADR is based on.
+
+## 1.1.1 (2026-12-26)
+
+### Fixed
+- Added the missing LICENSE file, with the original GIS Chat copyright notice
+- Credited GIS Chat in the README, plugin metadata and changelog
+- Removed two GIS Chat screenshots that were shown without credit
+- Corrected the docs: generated scripts are not sandboxed and API keys are not encrypted
+
+### Added
+- Repository, issue tracker and homepage links in the plugin metadata
+- CONTRIBUTING.md and docs/ARCHITECTURE.md
+
 ## 1.1.0 (2026-03-08)
 
 ### Added
